@@ -2,5 +2,10 @@
     "files.associations": {
         "ostream": "cpp",
         "iostream": "cpp"
+    },
+    "code-runner.runInTerminal": true,
+    "code-runner.saveFileBeforeRun": true,
+    "code-runner.executorMap": {
+        "cpp": "cd $dir && clang++ -std=c++17 -Wall -Wextra -pedantic $fileName -o $fileNameWithoutExt && ./$fileNameWithoutExt"
     }
 }
